@@ -1,10 +1,15 @@
 :root {
     /* --sidebar-bg-color: #2f855a; */
-    --sidebar-bg-color: #086d68;
-    --sidebar-item-hover: #38a169;
+    --bg-color: #e4e4e4;
+    --acc-color: #ffa711;
+    --sidebar-bg-color: #000000;
+    --sidebar-item-hover: #424242;
     /* --sidebar-item-active: #114e33; */
-    --sidebar-item-active: #064b47;
-    --sidebar-muted: #5f807e;
+    --sidebar-item-active: #747474;
+    --sidebar-muted: #92b6b3;
+
+    background-color: var(--bg-color);
+    /* font-size: 16px; */
 
     margin: 0;
     padding: 0;

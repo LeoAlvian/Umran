@@ -1,15 +1,30 @@
 <template>
-  Five Crowns
-  <img src="../assets/404.png" alt="" class="img">
+  <h1><span>Umran</span> Store</h1>
+  <!-- <img src="../assets/404.png" alt="" class="img"> -->
+  <OrderCard />
 </template>
 
 <script>
-export default {
 
+import OrderCard from '../components/OrderCard.vue'
+
+export default {
+  components: {OrderCard},
+  setup () {
+    return {  }
+  }
 }
 </script>
 
 <style scoped>
+
+h1 {
+  font-weight: 900;
+  text-align: center;
+}
+h1 span {
+  color: var(--acc-color);
+}
 
 .img {
   background-size: cover;
