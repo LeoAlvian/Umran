@@ -27,7 +27,6 @@ export default {
 <style scoped>
 
 .card {
-    margin: 0 0.4rem;
     background-color: white;
     border-radius: 10px;
     width: 12rem;

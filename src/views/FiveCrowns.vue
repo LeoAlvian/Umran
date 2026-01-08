@@ -1,7 +1,10 @@
 <template>
   <h1><span>Umran</span> Store</h1>
   <!-- <img src="../assets/404.png" alt="" class="img"> -->
-  <OrderCard />
+  <div class="cards">
+    <OrderCard />
+    <OrderCard />
+  </div>
 </template>
 
 <script>
@@ -31,6 +34,13 @@ h1 span {
   background-repeat: no-repeat;
   width: 100%;
   height: 100%;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 </style>

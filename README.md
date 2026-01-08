@@ -1,4 +1,4 @@
-# games-app
+# Umron-Store-app
 
 ## Project setup
 ```
